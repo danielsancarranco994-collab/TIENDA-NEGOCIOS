@@ -1,0 +1,52 @@
+{
+  "products": [],
+  "customers": [
+    {
+      "id": "cust-0aef8636dc",
+      "username": "clienteprueba",
+      "name": "Cliente Prueba",
+      "phone": "999888777",
+      "normalizedPhone": "999888777",
+      "passwordSalt": "7ea49d2f465c590034e3fad195b9f14e",
+      "passwordHash": "82519624a73e925896db296ea1c77b549b26947b230a5cfaec677c2011e5bdd78d556c0a1891afa30401c1e7dd2265521997628d281fb67746c33489735270b3",
+      "createdAt": "2026-12-15T05:39:09.558Z"
+    }
+  ],
+  "orders": [],
+  "expenses": [],
+  "ratings": [],
+  "paymentConfig": {
+    "holderName": "Negocios & S.R",
+    "storeWhatsapp": "+51 987 654 321",
+    "methods": [
+      {
+        "id": "yape",
+        "name": "Yape",
+        "badge": "💜 Yape",
+        "number": "987 654 321",
+        "instructions": "Yapea al número indicado y sube la captura o factura de pago."
+      },
+      {
+        "id": "plin",
+        "name": "Plin",
+        "badge": "🩵 Plin",
+        "number": "987 654 321",
+        "instructions": "Envía el pago por Plin al número indicado y adjunta tu comprobante."
+      },
+      {
+        "id": "transferencia",
+        "name": "Transferencia Bancaria (BCP)",
+        "badge": "🏦 Transferencia",
+        "number": "191-98765432-0-15",
+        "instructions": "Transfiere a la cuenta en Soles y adjunta tu voucher o factura."
+      },
+      {
+        "id": "otro",
+        "name": "Otro medio de pago",
+        "badge": "💳 Otro tipo de pago",
+        "number": "987 654 321",
+        "instructions": "Realiza el pago al número indicado y sube tu comprobante."
+      }
+    ]
+  }
+}
