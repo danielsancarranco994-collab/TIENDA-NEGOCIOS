@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: negocios-sr
+    runtime: node
+    plan: free
+    buildCommand: ""
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUSTED_PROXY_CIDRS
+        value: 74.220.48.0/24,74.220.56.0/24,127.0.0.0/8,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16
+      - key: ADMIN_USER
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
